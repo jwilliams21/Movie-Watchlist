@@ -1,0 +1,189 @@
+/* Elements */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    background-color: #121212;
+    color: whitesmoke;
+}
+
+header {
+    position: relative;
+}
+
+header > img {
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+input::placeholder {
+    background-color: #2E2E2F;
+    color: whitesmoke;
+}
+
+/* Classes */
+.title {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    width: 100%;
+    justify-content: space-evenly;
+    top: 26%;
+}
+
+.title > ul > li {
+    list-style-type: none;
+}
+
+.search {
+    position: relative;
+    top: -15;
+    left: 80;
+}
+
+.search-icon {
+    position: absolute;
+    height: 0.9em;
+    width: 0.9em;
+    top: 28%;
+    left: 10;
+}
+
+.search-bar {
+    background-color: #2E2E2F;
+    color: whitesmoke;
+    width: 20em;
+    padding: 0.5em 0 0.5em 3em;
+    border-radius: 5px 0 0 5px;
+    border: 1px solid #2E2E2F;
+}
+
+.search-btn {
+    color: whitesmoke;
+    background-color: #4B4B4B;
+    padding: 0.5em 1.5em;
+    border-radius: 0 5px 5px 0;
+    border: 1px solid #2E2E2F;
+    margin: -4.8;
+}
+
+.index-main {
+    margin-top: 10em;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+}
+
+.watchlist-main {
+    margin-top: 10em;
+    justify-items: center;
+}
+
+.grey-text {
+    color: #787878;
+}
+
+.flex-center {
+    margin-top: 10em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.flex-center > p {
+    margin: 0;
+}
+
+.add-watchlist {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 13.5em;
+}
+
+.plus-icon {
+    height: 1.1em;
+    width: 1.1em;
+}
+
+/* Movies Displayed */
+.movie-div {
+    display: flex;
+    width: 90%;
+    align-items: center;
+}
+
+.movie-div:not(:last-child) {
+    border-bottom: 2px solid whitesmoke;
+    margin-bottom: 1.8em;
+    padding-bottom: 1em;
+}
+
+.movie-poster {
+    height: 100%;
+    width: 10em;
+    margin-right: 0.7em;
+}
+
+.movie-movie-div {
+    display: block;
+}
+
+.movie-title-title-div,
+.movie-details-details-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.movie-title {
+    font-size: 1.125em;
+}
+
+.movie-rating,
+.movie-runtime,
+.movie-genre,
+.watchlist-btn,
+.remove-btn {
+    font-size: 0.75em;
+}
+
+.movie-rating {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 1em;
+}
+
+.rotten-tomato {
+    height: 2.2em;
+    width: 4em;
+}
+
+.watchlist-btn {
+    background-color: transparent;
+    color: whitesmoke;
+    border: none;
+    cursor: pointer;
+}
+
+.watchlist-btn > img {
+    padding-right: 0.2em;
+}
+
+.remove-btn {
+    display: flex;
+}
+
